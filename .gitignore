@@ -3,8 +3,9 @@
 # Dependencies
 node_modules/
 
-# Artifacts folder
+# Brainstorm folders
 artifacts/
+doc/
 
 # OS files
 .DS_Store
