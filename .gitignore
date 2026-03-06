@@ -5,7 +5,7 @@ node_modules/
 
 # Brainstorm folders
 artifacts/
-doc/
+# doc/ turned it off as I suppose doc should be in repo
 
 # OS files
 .DS_Store
